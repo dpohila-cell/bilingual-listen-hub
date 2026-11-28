@@ -9,6 +9,23 @@ Roles in this project, a deliberate override of `ROLES.md`: Claude is the
 main coder.** Codex writes the application code; Claude plans it and reviews it.
 Where the sections below say "you", they address Claude in that role.
 
+## One-time task at the next session start (delete this section once settled)
+
+Added on 2026-11-28 at the user's request, from a `!Core` session. At the start
+of the next conversation in this project, alongside the user's first task, start
+one background helper (approved in advance by the user on 2026-11-28; Claude
+sessions only, another tool skips this section): a fresh agent on the Sonnet
+model, read-only, with a short brief. It measures this file and every document it
+names to read first, in words, and proposes how to rebuild them to the workspace
+rule "A project's rules file is built like the workspace core"
+(`!Core/rules/documentation.md`): a short core with this project's own hard rules,
+"before X, read Y" lines for everything else, a short summary of what holds now as
+the only start-up reading instead of the full knowledge base or history, and every
+copy of a workspace rule deleted. It writes its proposal to the session's
+scratchpad and returns a short report. When the report arrives, show the user the
+proposal in plain words, with what it saves and what it costs, and change nothing
+before his "go". Once he has decided, delete this section.
+
 ## Read first
 
 - `project-docs/PRODUCT_BEHAVIOR.md` (authoritative product behavior)
