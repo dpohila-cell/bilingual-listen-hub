@@ -116,7 +116,7 @@ Codex, and reviews diffs; Codex writes the application code. The project now has
 one rule set read by every tool, instead of rules split across entry files that
 could drift apart.
 
-[sources: `AGENTS.md` 4ff8…4392, `CLAUDE.md` 9721…5b87, `PROJECT_INSTRUCTIONS.md` 8b81…965f]
+[sources: `AGENTS.md` 4ff8…4392, `CLAUDE.md` 9721…5b87, `PROJECT_INSTRUCTIONS.md` 8790…a78f]
 
 ### `private/` is ordinary project material, filed by person
 
@@ -135,6 +135,18 @@ moved. The folder currently holds only this README and a placeholder; no
 person-slug material exists yet.
 
 [sources: `private/README.md` a54e…94a7]
+
+### A one-time task was added to the project rules on 28 November
+
+`PROJECT_INSTRUCTIONS.md` now opens with a temporary section, added on 2026-11-28
+at the user's request from a `!Core` session: at the next session start in this
+project a read-only helper measures the rules file and the documents it names to
+read first, and proposes how to rebuild them as a short core with "before X, read
+Y" lines. The proposal is shown to the user and nothing changes before his "go";
+the section is deleted once he has decided. The rest of the file is unchanged.
+It was still present on 2026-12-01.
+
+[sources: `PROJECT_INSTRUCTIONS.md` 8790…a78f]
 
 ## Things
 
@@ -156,7 +168,7 @@ person-slug material exists yet.
 | docs/project-docs/ROADMAP.md | `336c…1dfa` | decision-grade |
 | docs/robots.txt | `5271…4cea` | decision-grade |
 | private/README.md | `a54e…94a7` | decision-grade |
-| PROJECT_INSTRUCTIONS.md | `8b81…965f` | decision-grade |
+| PROJECT_INSTRUCTIONS.md | `8790…a78f` | decision-grade |
 | public/robots.txt | `5271…4cea` | decision-grade |
 | raw/thinking/.PROMPTS.md | `ea13…2f8a` | exploratory |
 | README.md | `e726…4bde` | decision-grade |
