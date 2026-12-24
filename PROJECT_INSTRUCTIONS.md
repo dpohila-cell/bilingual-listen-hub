@@ -18,7 +18,7 @@ sessions only, another tool skips this section): a fresh agent on the Sonnet
 model, read-only, with a short brief. It measures this file and every document it
 names to read first, in words, and proposes how to rebuild them to the workspace
 rule "A project's rules file is built like the workspace core"
-(`!Core/rules/documentation.md`): a short core with this project's own hard rules,
+(`!Core/WORKSPACE_INSTRUCTIONS.md`, "What these files are"): a short core with this project's own hard rules,
 "before X, read Y" lines for everything else, a short summary of what holds now as
 the only start-up reading instead of the full knowledge base or history, and every
 copy of a workspace rule deleted. It writes its proposal to the session's
