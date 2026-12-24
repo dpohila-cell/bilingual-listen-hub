@@ -197,7 +197,9 @@ deploy targets.
 After any code change, verify it actually works, not only that it compiles, and finish
 with an honest verification report (see the End-of-work report above).
 
-- Always run `npx tsc --noEmit -p tsconfig.app.json` (zero errors) and `npm test`.
+- Always run `npx tsc --noEmit -p tsconfig.app.json` (zero errors) and the tests of the
+  changed block; the full `npm test` runs once, before the deploy (`!Core/ROLES.md`,
+  "Checking").
 - For logic / edge-function changes: add or extend a real test that runs the changed
   code with representative input and asserts the actual output. The current suite is
   effectively empty (one trivial test), building real tests is itself a roadmap item,
