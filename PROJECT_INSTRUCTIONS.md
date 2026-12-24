@@ -190,6 +190,7 @@ deploy targets.
   deploys are independent of the Pages build.
 - If a change is committed but not pushed, or an edge function is changed but not
   deployed, say so plainly: production is not updated yet.
+- A new version of the installed app is not called released until, on a copy installed on his device, the update button or bar appears with the install progress and the new version opens (the user, 2026-12-23).
 
 ### Verification After Implementation
 
