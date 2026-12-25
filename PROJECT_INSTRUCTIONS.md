@@ -28,9 +28,9 @@ before his "go". Once he has decided, delete this section.
 
 ## Read first
 
-- `project-docs/PRODUCT_BEHAVIOR.md` (authoritative product behavior)
-- `project-docs/ROADMAP.md` (planned vs done; keep it current as items progress)
-- `project-docs/ARCHITECTURE.md` (how the app actually works)
+- `docs/project-docs/PRODUCT_BEHAVIOR.md` (authoritative product behavior)
+- `docs/project-docs/ROADMAP.md` (planned vs done; keep it current as items progress)
+- `docs/project-docs/ARCHITECTURE.md` (how the app actually works)
 
 ## What you may and may not edit
 
