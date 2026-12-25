@@ -116,7 +116,7 @@ Codex, and reviews diffs; Codex writes the application code. The project now has
 one rule set read by every tool, instead of rules split across entry files that
 could drift apart.
 
-[sources: `AGENTS.md` 4ff8…4392, `CLAUDE.md` 9721…5b87, `PROJECT_INSTRUCTIONS.md` 8790…a78f]
+[sources: `AGENTS.md` 4ff8…4392, `CLAUDE.md` 9721…5b87, `PROJECT_INSTRUCTIONS.md` c803…c4e2]
 
 ### `private/` is ordinary project material, filed by person
 
@@ -146,7 +146,11 @@ Y" lines. The proposal is shown to the user and nothing changes before his "go";
 the section is deleted once he has decided. The rest of the file is unchanged.
 It was still present on 2026-12-01.
 
-[sources: `PROJECT_INSTRUCTIONS.md` 8790…a78f]
+[sources: `PROJECT_INSTRUCTIONS.md` c803…c4e2]
+
+### When an app version counts as released, and which tests run (2026-12-24)
+
+A new version of the installed app is not called released until, on a copy installed on the user's device, the update button or bar appears with install progress and the new version opens (decided 2026-12-23). After a code change: typecheck and the tests of the changed block. The full `npm test` runs once, before the deploy. [sources: `PROJECT_INSTRUCTIONS.md` c803…c4e2]
 
 ## Things
 
@@ -168,7 +172,7 @@ It was still present on 2026-12-01.
 | docs/project-docs/ROADMAP.md | `336c…1dfa` | decision-grade |
 | docs/robots.txt | `5271…4cea` | decision-grade |
 | private/README.md | `a54e…94a7` | decision-grade |
-| PROJECT_INSTRUCTIONS.md | `8790…a78f` | decision-grade |
+| PROJECT_INSTRUCTIONS.md | `c803…c4e2` | decision-grade |
 | public/robots.txt | `5271…4cea` | decision-grade |
 | raw/thinking/.PROMPTS.md | `ea13…2f8a` | exploratory |
 | README.md | `e726…4bde` | decision-grade |
